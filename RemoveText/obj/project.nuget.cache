@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "iULnyT6iWsM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\deding\\source\\repos\\RemoveText\\RemoveText\\RemoveText.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\deding\\.nuget\\packages\\opencvsharp4\\4.11.0.20250507\\opencvsharp4.4.11.0.20250507.nupkg.sha512",
+    "C:\\Users\\deding\\.nuget\\packages\\opencvsharp4.runtime.win\\4.11.0.20250507\\opencvsharp4.runtime.win.4.11.0.20250507.nupkg.sha512",
+    "C:\\Users\\deding\\.nuget\\packages\\project-babble.opencvsharp4.mini.runtime.win-x64\\4.11.0.1\\project-babble.opencvsharp4.mini.runtime.win-x64.4.11.0.1.nupkg.sha512",
+    "C:\\Users\\deding\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}
